@@ -59,6 +59,26 @@ public:
 		return name;
 	}
 
+	int GetAttack() {
+		return attack;
+	}
+
+	int GetDefense() {
+		return defense;
+	}
+
+	int GetLevel() {
+		return level;
+	}
+
+	int GetCurrentHP() {
+		return currentHp;
+	}
+
+	int GetMaxHP() {
+		return maximumHp;
+	}
+
 	bool LearnMove(Move move) {
 		bool isLearned = false;
 
