@@ -95,4 +95,22 @@ public:
 
 		return isForgotten;
 	}
+
+	Move GetMoveByPosition(int position) {
+		return moves[position];
+	}
+
+	Move GetMoveByName(std::string _name) {
+		Move move;
+
+		for (int i = 0; i < moves.size(); i++) {
+			if (moves[i].GetName() == _name) {
+				move = moves[i];
+
+				break;
+			}
+		}
+
+		return move;
+	}
 };
