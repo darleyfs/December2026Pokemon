@@ -77,4 +77,22 @@ public:
 
 		return isLearned;
 	}
+
+	bool ForgetMove(std::string _name) {
+		bool isForgotten = false;
+
+		for (int i = 0; i < moves.size(); i++) {
+			Move move = moves[i];
+
+			if (move.GetName() == _name) {
+				moves[i] = Move();
+
+				isForgotten = true;
+
+				break;
+			}
+		}
+
+		return isForgotten;
+	}
 };
