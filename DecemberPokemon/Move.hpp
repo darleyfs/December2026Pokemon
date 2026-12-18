@@ -31,4 +31,8 @@ public:
 	std::string GetName() {
 		return name;
 	}
+
+	Type GetType() {
+		return type;
+	}
 };

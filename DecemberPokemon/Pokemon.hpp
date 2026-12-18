@@ -58,4 +58,23 @@ public:
 	std::string GetName() {
 		return name;
 	}
+
+	bool LearnMove(Move move) {
+		bool isLearned = false;
+
+		for (int i = 0; i < moves.size(); i++) {
+			Move currentMove = moves[i];
+
+			if (currentMove.GetType() == Type::NONE) {
+				moves[i] = move;
+
+				isLearned = true;
+
+				break;
+			}
+		}
+
+
+		return isLearned;
+	}
 };
