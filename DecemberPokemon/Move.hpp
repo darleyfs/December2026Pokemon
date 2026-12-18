@@ -27,4 +27,8 @@ public:
 		currentPp = _currentPp;
 		maxPp = _maxPp;
 	}
+
+	std::string GetName() {
+		return name;
+	}
 };
