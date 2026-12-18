@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DecemberPokemon/DecemberPokemon.vcxproj" Id="502cd029-bf1c-480a-91ad-cf916e0df7cc" />
+</Solution>

@@ -1,0 +1,18 @@
+enum class Type {
+	NORMAL,
+	FIGHTING,
+	FLYING,
+	FIRE,
+	WATER,
+	ICE,
+	PSYCHIC,
+	GHOST,
+	BUG,
+	GRASS,
+	DRAGON,
+	ELECTRIC,
+	POISON,
+	GROUND,
+	ROCK,
+	NONE
+};
